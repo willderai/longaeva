@@ -1,0 +1,1 @@
+[{"name": "read_file", "description": "Read a file from disk. Returns text. Fails on binary.", "input_schema": {"type": "object", "properties": {"path": {"type": "string"}}}}]

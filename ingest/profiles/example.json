@@ -1,0 +1,6 @@
+{"sources": [
+  {"kind": "instructions", "path": "ingest/fixtures/INSTR.md", "scope": "org.crew.alpha"},
+  {"kind": "memory_folder", "path": "ingest/fixtures/mem", "scope": "org.crew.alpha"},
+  {"kind": "skills", "path": "ingest/fixtures/skills", "scope": "org.crew.alpha"},
+  {"kind": "tools", "path": "ingest/fixtures/tools.json", "scope": "org.shared"}
+]}

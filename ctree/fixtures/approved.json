@@ -1,0 +1,60 @@
+{
+ "approved": {
+  "deptXsales/memory.sales.lookalike": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "d6a34687eba6beca6acfbb5dec79b8af3d52d996cbaf686f878caf3e80c5168a"
+  },
+  "dept_sales/memory.sales.pipeline": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "4db2153140ffa2b0f93f8a16b516b70a6503ae9fc64debfc07eaad5101805f33"
+  },
+  "org.crew.alpha.ops/memory.deploy.routine": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "e157d37f8ecb4836335c48c295b01596f61c4dcbd673c1171a794161307a4a20"
+  },
+  "org.crew.alpha/rule.git.branches": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "76d7de6a8dcd480aceefddcb0ff4f3c74807b388c866a91fceb3e8e3c1950bb5"
+  },
+  "org.crew.alpha/rule.git.commits": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "1fe3cfb6408e6486f10baad44615d887f3353144106fcdb0d4eb2c4d85387f5a"
+  },
+  "org.crew.alpha/skill.review.pr": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "06ee5450565a178f05b1f3fc2da56ff28317c37a1c19a03884eb5d4e6b9eeb10"
+  },
+  "org.crewx/memory.crewx.secret": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "15b242fb0d55b3d718d8e7958649e0968e79cf7c966ba2f902e4ede7baa9ee38"
+  },
+  "org.shared/tool.search.web": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "d8c56bcc9be734441a2998459a73aa0c37a9d341f96d1c87050344e668a3308f"
+  },
+  "org/memory.org.parent": {
+   "approved_at": "1970-01-01T00:00:00Z",
+   "approved_by": "test",
+   "how": "fixture",
+   "sha256": "87f4ddb65591a8bf42299f15f265801f883160fa2b364190f94d93190d362393"
+  }
+ },
+ "bootstrap": false,
+ "format": 2
+}

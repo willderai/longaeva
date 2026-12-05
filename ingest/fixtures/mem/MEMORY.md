@@ -1,0 +1,2 @@
+- [Alpha note](alpha.md) — the first memory, with a deliberately long hook that goes on and on past the card cap for sure yes
+- [Beta note](beta.md) — second
